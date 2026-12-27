@@ -1,0 +1,7 @@
+order_id: Order ka number
+order_date: Order ki date
+customer_id: Customer ID
+region: Area
+category: Category
+quantity: Quantity
+sales: Amount

@@ -1,0 +1,22 @@
+Project: InsightIQ - Sales Analytics (Week 1)
+
+Business Problem:
+Company ko yeh samajhna hai ki sales kaise chal rahi hain, kaunse region se zyada paisa aa raha hai, aur customers kaise badh rahe hain.
+
+5 Business Questions:
+1. Har mahine sales badh rahi hai ya kam ho rahi hai?
+2. North, South, East, West mein sabse zyada sales kahan hoti hai?
+3. Kaunsi category sabse zyada bikti hai?
+4. Ek order ki average value kitni hai?
+5. Naye customers kis mahine mein zyada aate hain?
+
+KPIs:
+- Revenue: 48.2 Lakhs (sample target)
+- Orders: 3910
+- Customers: 1275
+
+Timeline:
+- Week 1: Setup, data check, basic charts
+- Week 2: Cleaning aur deeper analysis
+- Week 3: Customer groups
+- Week 4: Final dashboard

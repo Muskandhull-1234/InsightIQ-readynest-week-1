@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,region,category,quantity,sales
+ORD1,2024-01-05,C1,North,Electronics,1,1200
+ORD2,2024-02-06,C2,South,Apparel,2,900
+ORD3,2024-03-07,C3,East,Home,1,700
+ORD4,2024-04-08,C4,West,Books,3,600
+ORD5,2024-05-09,C5,North,Beauty,1,500
